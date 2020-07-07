@@ -8,15 +8,33 @@ The input for RNA-Scoop consists of a single JSON file which specifies the paths
 
 ### Matrix
 
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/v42FMt4/matrix.png" width="494" height="292"/>
+  <kbd>
+</p>
+
 In the matrix, every row represents a cell and each column represents an isoform. While it is expected that the values in the matrix will be in TPM, users can use any unit of transcript expression that they wish.
 
 ### Matrix Row Labels
 
-The matrix row label file contains the labels that will be assigned to each cells on separate lines. For example, looking at the sample file above, we can see that the cell represented by the first row in the matrix will be assigned the label "".
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/P4VLsN7/row.png" width="325" height="361"/>
+  <kbd>
+</p>
+
+The matrix row label file contains the labels that will be assigned to each cells on separate lines. For example, looking at the sample file above, we can see that the cell represented by the first row in the matrix will be assigned the label "Microglia".
 
 ### Matrix Column Labels
 
-The matrix column label file contains the IDs of each of the isoform on separate lines. For example, looking at the sample file above, we can see that the ID of the isoform represented by the first column in the matrix is "".
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/48r8TDZ/column.png" width="325" height="361"/>
+  <kbd>
+</p>
+
+The matrix column label file contains the IDs of each of the isoform on separate lines. For example, looking at the sample file above, we can see that the ID of the isoform represented by the first column in the matrix is "ENSMUST00000189941".
 
 **Note:** An isoform's ID in the GTF file must be the same as its ID in the matrix column label file. 
 
@@ -35,6 +53,8 @@ The gene selector dialogue allows users to select genes for the isoform view, wh
 You can search for a gene of interest by typing its name or ID into the search box at the top. The "Genes" table is also sortable by ID, name, number of isoforms, and maximum fold change across clusters in the t-SNE plot. To sort the table, click on the column headers. Clicking on a header once will sort the table based on the values in that column in increasing order, and clicking on the header twice will sort the table based on the values in that column in decreasing order.
 
 To select genes of interest, click on the gene in the "Genes" table and press the "Add selected" button. To remove a gene, click on the gene in the "Genes Shown" table and press the "Remove selected" button. To clear all selected genes, press the "Clear all" button. Note that you can select multiple genes at the same time by holding down the shift or control keys.
+
+**Note:** The maximum fold change of a gene across the clusters in the t-SNE plot is the maximum of its isoforms' maximum fold changes. For example, consider a t-SNE plot where cells are either labelled "Th", "CTL" or "Treg". Consider a gene which has 2 isoforms: IsoformA and IsoformB. IsoformA has an average expression of 200 TPM in Th cells, 400 TPM in CTLs, and 800 TPM in Tregs. Its max fold change is then 4. IsoformB has an average expression of 100 TPM in Th Cells, 100 TPM in CTLs, and 800 TPM in Tregs. Its max fold change is 8. Since 8 > 4, the maximum fold change of the gene is 8.
 
 ## Isoform view 
 
