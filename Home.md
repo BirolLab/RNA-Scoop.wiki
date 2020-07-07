@@ -30,18 +30,26 @@ To load a dataset, type the JSON file's path into the field which reads "Insert 
 
 ## Gene selector dialogue
 
-## Isoform view
+The gene selector dialogue allows users to select genes for the isoform view, where all isoforms of selected genes are displayed. To open the dialogue, click on the "Select genes" button.
 
+You can search for a gene of interest by typing its name or ID into the search box at the top. The "Genes" table is also sortable by ID, name, number of isoforms, and maximum fold change across clusters in the t-SNE plot. To sort the table, click on the column headers. Clicking on a header once will sort the table based on the values in that column in increasing order, and clicking on the header twice will sort the table based on the values in that column in decreasing order.
 
-### Isoform Representation
+To select genes of interest, click on the gene in the "Genes" table and press the "Add selected" button. To remove a gene, click on the gene in the "Genes Shown" table and press the "Remove selected" button. To clear all selected genes, press the "Clear all" button. Note that you can select multiple genes at the same time by holding down the shift or control keys.
 
-The isoform representation is similar to that used in UCSC Genome Browser and IGV. Exons are represented by boxes and lines represent spliced introns. By default, isoforms are drawn according to their exons' chromosomal coordinates as if the corresponding genes were on the positive strand of the genome. 
+## Isoform view 
 
-Isoforms are coloured according to their average expression in the cells in the t-SNE plot.
+### Isoforms
+
+Isoform representation is similar to that used in UCSC Genome Browser and IGV. Exons are represented by boxes and lines represent spliced introns. By default, isoforms are drawn according to their exons' chromosomal coordinates as if the corresponding genes were on the positive strand of the genome. 
+
+Isoforms are coloured according to their average expression in the cells in the t-SNE plot. When cells in the t-SNE plot are selected, the isoforms are coloured according to their average expression in the selected cells only.
+
+Isoforms are selectable. When a group of isoforms is selected, the cells in the t-SNE plot which express any of those isoforms are selected. To select a group of isoforms, click and drag the mouse to create a rectangular selection box. When the mouse is released, all isoforms that were inside the box will be selected. To add to the group of selected isoforms, hold down shift when releasing the mouse. To remove isoforms from the selected group, hold down control when releasing the mouse.
 
 ### Dot Plot
 
-### Isoform View Settings
+
+### View Settings
 
 ## TPM gradient
 
