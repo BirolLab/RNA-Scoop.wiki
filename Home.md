@@ -81,12 +81,26 @@ Users have the options:
   * Helps users hide potentially incomplete isoforms and noise from sequencing
 * Hide the dot plot
 * Display isoform and gene names/IDs
-  * Gene labels can consist of gene IDs, gene names, or both. Note that if you select the option to show gene name, and there is no name for one of the genes being displayed, it will be labelled with its ID instead.
+  * Gene labels can consist of gene IDs, gene names, or both. 
   * Isoforms have the option to be label-less, or be labelled with their isoform ID, isoform name, or both.
+
+**Note:** If you choose to show gene name, and there is no name for one of the genes being displayed, it will be labelled with its ID instead. Similarly, if you choose to show isoform name, and one of the isoform's doesn't have a name, the isoform will either not be labelled, or be labelled with just its ID if that option is also selected.
+
 ## TPM gradient
 
-## Cell cluster view
+The TPM gradient is the gradient by which the isoforms and dots in the dot plot are coloured. You can open the dialogue by pressing the "Set TPM gradient" button. 
 
+In the dialogue you can change the TPM cut-offs, change the colors of the gradient, and change the scale of the gradient from linear to logarithmic, and vice versa. By default the TPM cut-offs are set to the automatic values, which are calculated based on the interquartile range of the non-zero matrix values.
+
+**Note:** Specifically, the automatic max and min values are calculated as so:
+ 
+IQR = Q3 - Q1 (based on non-zero values in matrix only)     
+min = Q1 − 1.5 · IQR  
+max = Q3 + 1.5 · IQR
+
+## t-SNE Plot
+
+To draw
 ## Label set manager
 
 ## Saving a session
