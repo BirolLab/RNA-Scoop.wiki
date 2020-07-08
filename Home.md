@@ -62,15 +62,27 @@ To select genes of interest, click on the gene in the "Genes" table and press th
 
 Isoform representation is similar to that used in UCSC Genome Browser and IGV. Exons are represented by boxes and lines represent spliced introns. By default, isoforms are drawn according to their exons' chromosomal coordinates as if the corresponding genes were on the positive strand of the genome. 
 
-Isoforms are coloured according to their average expression in the cells in the t-SNE plot. When cells in the t-SNE plot are selected, the isoforms are coloured according to their average expression in the selected cells only.
+Isoforms are coloured according to their average expression in the cells in the t-SNE plot. When cells in the t-SNE plot are selected, the isoforms are coloured according to their average expression in the selected cells only. If the t-SNE plot has not been drawn yet, the isoforms are coloured gray. To find the actual average expression of an isoform, hover the cursor over it, and tooltip will appear with the value rounded to one decimal place.
 
 Isoforms are selectable. When a group of isoforms is selected, the cells in the t-SNE plot which express any of those isoforms are selected. To select a group of isoforms, click and drag the mouse to create a rectangular selection box. When the mouse is released, all isoforms that were inside the box will be selected. To add to the group of selected isoforms, hold down shift when releasing the mouse. To remove isoforms from the selected group, hold down control when releasing the mouse.
 
 ### Dot Plot
 
+By default, a dot plot is drawn next to each isoform (if the t-SNE plot is drawn). Each dot is coloured according to its isoform's average expression in the cells of its cluster, and it's size represents the percentage of cells in its cluster which express the isoform. There are 4 dot sizes, the smallest is used if <= 25% of the cells in the cluster express the isoform, the second smallest if <= 50%, the third if <= 75% and the biggest if <= 100%.
+
+When cells are selected, the values in the dot plot are calculated based on the selected cells only.
 
 ### View Settings
 
+Users have the options:
+* Reverse complement isoforms on the negative strand
+  * Useful for datasets produced by strand specific sequencing
+* Hide single-exon isoforms
+  * Helps users hide potentially incomplete isoforms and noise from sequencing
+* Hide the dot plot
+* Display isoform and gene names/IDs
+  * Gene labels can consist of gene IDs, gene names, or both. Note that if you select the option to show gene name, and there is no name for one of the genes being displayed, it will be labelled with its ID instead.
+  * Isoforms have the option to be label-less, or be labelled with their isoform ID, isoform name, or both.
 ## TPM gradient
 
 ## Cell cluster view
