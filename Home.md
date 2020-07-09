@@ -100,8 +100,30 @@ max = Q3 + 1.5 · IQR
 
 ## t-SNE Plot
 
-To draw
+The t-SNE plot is generated from the loaded matrix files. To draw the t-SNE plot, press the "Draw t-SNE" button.
+
+The t-SNE plot is interactive, allowing users to zoom in/out of different areas and pan the plot freely. To zoom into an area, put your mouse over that area and scroll towards you. Similarly to zoom out, scroll away from you. To pan the plot, hold down the control key and click and drag the cursor.
+
+Cells are selectable via lasso selection. To select a group of cells, click and drag your cursor to create a lasso selection shape. After releasing the cursor, all cells that were in that shape will be selected. To select additional cells, hold down shift when you click and drag the mouse. When cells are selected, the isoforms in the isoform view are calculated based on their average expression in the selected cells only, and the dot plot is generated from the selected cells only as well. For more information on this, see the **Isoform view** section.
+
+The t-SNE plot supports multiple label sets. See the **Label set manager** section for details.
+
 ## Label set manager
 
+The label set manager allows users to switch between label sets and create new label sets via cell selection. To open the label set manager dialogue, press the "Change cluster labels" button.
+
+To change the label set in use, click on the desired label set in the list. To remove a label set, click on it and then press the "Remove selected" button.
+
+To add a new label set, press the "Add new" button. You will then be able to customize your new label set. 
+
+To add a custom label and color to a group of cells, select those cells in the t-SNE plot (see the **t-SNE plot** section for instructions on how to do this) and then press the button labelled "Add new cluster from cell selection". To change the label text, double click on the label in the cluster labels table. Type your preferred label into the text box and then press "Enter". To change the color, use the custom color picker in the color column.
+
+To remove a cluster label from the label set, select the cluster label in the table, and then press the "Remove selected" button.
+
+To change the name of the label set, type the desired name into the text box at the top.
+
+Save the label set by pressing the "Save label set" button. Once the label set is saved, you will be able to use it at any time during the session.
+
 ## Saving a session
-blah
+
+You can save your the settings of RNA-Scoop...
