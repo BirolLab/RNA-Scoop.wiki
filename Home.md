@@ -141,6 +141,18 @@ To change the name of the label set, type the desired name into the text box at 
 
 Save the label set by pressing the "Save label set" button. Once the label set is saved, you will be able to use it at any time during the session.
 
-## Saving a session
+## Saving, loading and resetting a session
 
-You can save your the settings of RNA-Scoop...
+### Saving a session
+**You can save your the settings of RNA-Scoop (isoform view settings, which panels are open/closed, path to last loaded JSON file, console messages)** to a JSON file and load it at any time. To save a session, click on the "Save session" option in the File menu. You will then be able to give your JSON file a name, and choose the location to save it.
+
+**Note:** Each time you close RNA-Scoop your current settings are automatically saved to JSON file (in a directory named .rnascoop). When you open the program again, these settings will be loaded.
+
+### Loading a session
+To load a session, go under the File menu and click the "Load session" option. Use the file chooser to navigate to a previously saved JSON file, and select it to load it.
+
+**Note:** When loading a new session, all data from current session (matrix, GTF file, console messages...) is cleared.
+
+### Resetting a session
+Resetting a session clears all current session data (matrix, GTF file, console messages, path to JSON file), and sets the settings of RNA-Scoop to the default. To reset a session, go under the File menu and press the "Reset session" option.
+
