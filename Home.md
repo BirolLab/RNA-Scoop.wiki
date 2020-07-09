@@ -11,7 +11,7 @@ The input for RNA-Scoop consists of a single JSON file which specifies the paths
 <p align="center">
   <kbd>
     <img src="https://i.ibb.co/v42FMt4/matrix.png" width="494" height="292"/>
-  <kbd>
+  </kbd>
 </p>
 
 In the matrix, every row represents a cell and each column represents an isoform. While it is expected that the values in the matrix will be in TPM, users can use any unit of transcript expression that they wish.
@@ -21,7 +21,7 @@ In the matrix, every row represents a cell and each column represents an isoform
 <p align="center">
   <kbd>
     <img src="https://i.ibb.co/P4VLsN7/row.png" width="325" height="361"/>
-  <kbd>
+  </kbd>
 </p>
 
 The matrix row label file contains the labels that will be assigned to each cells on separate lines. For example, looking at the sample file above, we can see that the cell represented by the first row in the matrix will be assigned the label "Microglia".
@@ -31,7 +31,7 @@ The matrix row label file contains the labels that will be assigned to each cell
 <p align="center">
   <kbd>
     <img src="https://i.ibb.co/48r8TDZ/column.png" width="325" height="361"/>
-  <kbd>
+  </kbd>
 </p>
 
 The matrix column label file contains the IDs of each of the isoform on separate lines. For example, looking at the sample file above, we can see that the ID of the isoform represented by the first column in the matrix is "ENSMUST00000189941".
@@ -43,6 +43,17 @@ The matrix column label file contains the IDs of each of the isoform on separate
 ********
 ## Loading a dataset
 To load a dataset, type the JSON file's path into the field which reads "Insert path to file here". You can also drag and drop the JSON file into the field. This will automatically copy the path of the file into it. Once the path has been set, press "Enter" to load the dataset.
+
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/Y82vPdR/1.gif" width="839" height="581"/>
+  </kbd>
+</p>
+<p align="center">
+<em>Loading a dataset by dragging and dropping the JSON file</em>
+</p>
+
+<br/>
 
 **Note:** The field which reads "Insert path to file here" must be in focus (surrounded by blue border) when "Enter" is pressed for the dataset to load.
 
@@ -87,6 +98,12 @@ Users have the options:
 **Note:** If you choose to show gene name, and there is no name for one of the genes being displayed, it will be labelled with its ID instead. Similarly, if you choose to show isoform name, and one of the isoform's doesn't have a name, the isoform will either not be labelled, or be labelled with just its ID if that option is also selected.
 
 ## TPM gradient
+
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/nDS5TsS/Annotation-2020-07-09-001204.png" width="598" height="277"/>
+  </kbd>
+</p>
 
 The TPM gradient is the gradient by which the isoforms and dots in the dot plot are coloured. You can open the dialogue by pressing the "Set TPM gradient" button. 
 
