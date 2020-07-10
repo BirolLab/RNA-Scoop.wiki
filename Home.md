@@ -73,11 +73,11 @@ To select genes of interest, click on the gene in the "Genes" table and press th
 
 <p align="center">
   <kbd>
-    <img src="https://github.com/msteph11/RNA-Scoop-Wiki-Images/blob/master/geneselector.gif?raw=true" width="857" height="593"/>
+    <img src="https://github.com/msteph11/RNA-Scoop-Wiki-Images/blob/master/shortgeneselector.gif?raw=true" width="857" height="593"/>
   </kbd>
 </p>
 <p align="center">
-<em>Adding and removing genes using the gene selector</em>
+  <em>Adding differentially expressed genes using the gene selector</em>
 </p>
 
 
@@ -105,13 +105,24 @@ Isoforms are coloured according to their average expression in the cells in the 
 
 Isoforms are selectable. When a group of isoforms is selected, the cells in the t-SNE plot which express any of those isoforms are selected. To select a group of isoforms, click and drag the mouse to create a rectangular selection box. When the mouse is released, all isoforms that were inside the box will be selected. To add to the group of selected isoforms, hold down shift when releasing the mouse. To remove isoforms from the selected group, hold down control when releasing the mouse.
 
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/KXCXPVF/select.gif" width="836" height="579">
+  </kbd>
+</p>
+<p align="center">
+  <em>Selecting a group of isoforms in the isoform view</em>
+</p>
+
 ### Dot Plot
 
 By default, a dot plot is drawn next to each isoform (if the t-SNE plot is drawn). Each dot is coloured according to its isoform's average expression in the cells of its cluster, and it's size represents the percentage of cells in its cluster which express the isoform. There are 4 dot sizes, the smallest is used if <= 25% of the cells in the cluster express the isoform, the second smallest if <= 50%, the third if <= 75% and the biggest if <= 100%.
 
+If you hover your mouse over a dot, a tooltip displaying the average expression in the cluster and percentage of cells in the cluster which express the isoform will appear.
+
 <p align="center">
   <kbd>
-    <img src="https://i.ibb.co/0K5Y8p6/dotplot.png" width="496" height="231"/>
+    <img src="https://i.ibb.co/j4wPTx5/dothover.png" width="472" height="277"/>
   </kbd>
 </p>
 
@@ -155,6 +166,15 @@ max = Q3 + 1.5 · IQR
 
 ## t-SNE Plot
 
+<p align="center">
+  <kbd>
+    <img src="https://github.com/msteph11/RNA-Scoop-Wiki-Images/blob/master/tsne.gif?raw=true" width="837" height="595"/>
+  </kbd>
+</p>
+<p align="center">
+  <em>Selecting groups of cells in the t-SNE plot and viewing differences in expression</em>
+</p>
+
 The t-SNE plot is generated from the loaded matrix files. To draw the t-SNE plot, press the "Draw t-SNE" button.
 
 The t-SNE plot is interactive, allowing users to zoom in/out of different areas and pan the plot freely. To zoom into an area, put your mouse over that area and scroll towards you. Similarly to zoom out, scroll away from you. To pan the plot, hold down the control key and click and drag the cursor.
@@ -164,6 +184,12 @@ Cells are selectable via lasso selection. To select a group of cells, click and 
 The t-SNE plot supports multiple label sets. See the **Label set manager** section for details.
 
 ## Label set manager
+
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/cF4SqKD/labelset.png" width="495" height="358"/>
+  </kbd>
+</p>
 
 The label set manager allows users to switch between label sets and create new label sets via cell selection. To open the label set manager dialogue, press the "Change cluster labels" button.
 
