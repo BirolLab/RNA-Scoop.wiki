@@ -59,15 +59,37 @@ To load a dataset, type the JSON file's path into the field which reads "Insert 
 
 ## Gene selector dialogue
 
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/JzhN1NS/geneselector.png" width="622" height="382"/>
+  </kbd>
+</p>
+
 The gene selector dialogue allows users to select genes for the isoform view, where all isoforms of selected genes are displayed. To open the dialogue, click on the "Select genes" button.
 
 You can search for a gene of interest by typing its name or ID into the search box at the top. The "Genes" table is also sortable by ID, name, number of isoforms, and maximum fold change across clusters in the t-SNE plot. To sort the table, click on the column headers. Clicking on a header once will sort the table based on the values in that column in increasing order, and clicking on the header twice will sort the table based on the values in that column in decreasing order.
 
 To select genes of interest, click on the gene in the "Genes" table and press the "Add selected" button. To remove a gene, click on the gene in the "Genes Shown" table and press the "Remove selected" button. To clear all selected genes, press the "Clear all" button. Note that you can select multiple genes at the same time by holding down the shift or control keys.
 
+<p align="center">
+  <kbd>
+    <img src="https://github.com/msteph11/RNA-Scoop-Wiki-Images/blob/master/geneselector.gif?raw=true" width="857" height="593"/>
+  </kbd>
+</p>
+<p align="center">
+<em>Adding and removing genes using the gene selector</em>
+</p>
+
+
 **Note:** The maximum fold change of a gene across the clusters in the t-SNE plot is the maximum of its isoforms' maximum fold changes. For example, consider a t-SNE plot where cells are either labelled "Th", "CTL" or "Treg". Consider a gene which has 2 isoforms: IsoformA and IsoformB. IsoformA has an average expression of 200 TPM in Th cells, 400 TPM in CTLs, and 800 TPM in Tregs. Its max fold change is then 4. IsoformB has an average expression of 100 TPM in Th Cells, 100 TPM in CTLs, and 800 TPM in Tregs. Its max fold change is 8. Since 8 > 4, the maximum fold change of the gene is 8.
 
 ## Isoform view 
+
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/9GLyZQR/isoformplot.png" width="932" height="647"/>
+  </kbd>
+</p>
 
 ### Isoforms
 
@@ -75,17 +97,30 @@ Isoform representation is similar to that used in UCSC Genome Browser and IGV. E
 
 Isoforms are coloured according to their average expression in the cells in the t-SNE plot. When cells in the t-SNE plot are selected, the isoforms are coloured according to their average expression in the selected cells only. If the t-SNE plot has not been drawn yet, the isoforms are coloured gray. To find the actual average expression of an isoform, hover the cursor over it, and tooltip will appear with the value rounded to one decimal place.
 
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/sJYTkJx/statichover.png" width="468" height="246"/>
+  </kbd>
+</p>
+
 Isoforms are selectable. When a group of isoforms is selected, the cells in the t-SNE plot which express any of those isoforms are selected. To select a group of isoforms, click and drag the mouse to create a rectangular selection box. When the mouse is released, all isoforms that were inside the box will be selected. To add to the group of selected isoforms, hold down shift when releasing the mouse. To remove isoforms from the selected group, hold down control when releasing the mouse.
 
 ### Dot Plot
 
 By default, a dot plot is drawn next to each isoform (if the t-SNE plot is drawn). Each dot is coloured according to its isoform's average expression in the cells of its cluster, and it's size represents the percentage of cells in its cluster which express the isoform. There are 4 dot sizes, the smallest is used if <= 25% of the cells in the cluster express the isoform, the second smallest if <= 50%, the third if <= 75% and the biggest if <= 100%.
 
+<p align="center">
+  <kbd>
+    <img src="https://i.ibb.co/0K5Y8p6/dotplot.png" width="496" height="231"/>
+  </kbd>
+</p>
+
 When cells are selected, the values in the dot plot are calculated based on the selected cells only.
 
 ### View Settings
 
-Users have the options:
+<img align="right" src="https://i.ibb.co/qry6HHH/Annotation-2020-07-10-013607.png" width="365" height="305"/>
+Users can change the settings of the isoform view by going to the Isoform plot sub-menu under the View menu. Users have the options:
 * Reverse complement isoforms on the negative strand
   * Useful for datasets produced by strand specific sequencing
 * Hide single-exon isoforms
@@ -94,8 +129,11 @@ Users have the options:
 * Display isoform and gene names/IDs
   * Gene labels can consist of gene IDs, gene names, or both. 
   * Isoforms have the option to be label-less, or be labelled with their isoform ID, isoform name, or both.
-
+  
+&nbsp;     
 **Note:** If you choose to show gene name, and there is no name for one of the genes being displayed, it will be labelled with its ID instead. Similarly, if you choose to show isoform name, and one of the isoform's doesn't have a name, the isoform will either not be labelled, or be labelled with just its ID if that option is also selected.
+
+<br/>
 
 ## TPM gradient
 
