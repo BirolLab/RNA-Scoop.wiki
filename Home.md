@@ -4,10 +4,10 @@
   </kbd>
 </p>
 <p align="center">
-  <em>Visualization of 3840 cells from the Tabula Muris compendium in RNA-Scoop</em>
+  <em>Visualization of 6,912 cells from the Tabula Muris compendium in RNA-Scoop</em>
 </p>
 
-**RNA-Scoop** is a tool that provides an interactive visualization of isoforms in single cell transcriptomes. With it, users can explore isoform expression patterns across thousands of cells. 
+**RNA-Scoop** is a tool that provides an interactive visualization of single cell transcriptomes. With it, users can explore transcript expression patterns across thousands of cells. 
  
 To learn how to use the tool, please consult the following topics:
 
