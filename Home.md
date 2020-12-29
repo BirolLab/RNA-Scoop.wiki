@@ -1,6 +1,6 @@
 <p align="center">
   <kbd>
-    <img src="https://github.com/bcgsc/RNA-Scoop/blob/master/src/wiki/images/rnascoop.png?raw=true" width="838" height="581"/>
+    <img src="https://github.com/bcgsc/RNA-Scoop/blob/master/src/wiki/images/rnascoop.png?raw=true" width="857" height="548"/>
   </kbd>
 </p>
 <p align="center">
