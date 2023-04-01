@@ -20,3 +20,4 @@ To learn how to use the tool, please consult the following topics:
 7. [Gene filterer](https://github.com/bcgsc/RNA-Scoop/wiki/7.-Gene-filterer)
 8. [Label set manager](https://github.com/bcgsc/RNA-Scoop/wiki/8.-Label-set-manager)
 9. [Saving, loading, and resetting a session](https://github.com/bcgsc/RNA-Scoop/wiki/9.-Saving,-loading-and-resetting-a-session)
+10. [Exporting figures](https://github.com/bcgsc/RNA-Scoop/wiki/10.-Exporting-figures)
